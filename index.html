@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>School Registration Form</h1>
+        <p class="subtitle">Please fill in the details below</p>
+
+        <form>
+            <h3>Student Information</h3>
+
+            <label>Student Name</label>
+            <input type="text" placeholder="Enter student name" required>
+
+            <div class="row">
+                <div>
+                    <label>Date of Birth</label>
+                    <input type="date" required>
+                </div>
+                <div>
+                    <label>Gender</label>
+                    <select required>
+                        <option value="">Select Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+            </div>
+
+            <label>Class Applying For</label>
+            <select required>
+                <option value="">Select Class</option>
+                <option>Nursery</option>
+                <option>LKG</option>
+                <option>UKG</option>
+                <option>Class 1</option>
+                <option>Class 2</option>
+                <option>Class 3</option>
+                <option>Class 4</option>
+                <option>Class 5</option>
+                <option>Class 6</option>
+                <option>Class 7</option>
+                <option>Class 8</option>
+                <option>Class 9</option>
+                <option>Class 10</option>
+                <option>Class 11</option>
+                <option>Class 12</option>
+            </select>
+
+            <h3>Parent Information</h3>
+
+            <label>Father's Name</label>
+            <input type="text" placeholder="Enter father's name" required>
+
+            <label>Mother's Name</label>
+            <input type="text" placeholder="Enter mother's name" required>
+
+            <label>Parent's Mobile Number</label>
+            <input type="tel" placeholder="Enter mobile number" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter email address">
+
+            <h3>Address Information</h3>
+
+            <label>Full Address</label>
+            <textarea rows="3" placeholder="Enter your full address" required></textarea>
+
+            <div class="row">
+                <div>
+                    <label>City</label>
+                    <input type="text" placeholder="Enter city">
+                </div>
+                <div>
+                    <label>PIN Code</label>
+                    <input type="text" placeholder="Enter PIN code">
+                </div>
+            </div>
+
+            <label>Previous School Name</label>
+            <input type="text" placeholder="Enter previous school name">
+
+            <div class="terms">
+                <input type="checkbox" id="agree" required>
+                <label for="agree">
+                    I confirm that the information provided is correct.
+                </label>
+            </div>
+
+            <button type="submit">Register Now</button>
+            <button type="reset" class="reset">Reset Form</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
