@@ -12,20 +12,20 @@
         <h1>School Registration Form</h1>
         <p class="subtitle">Please fill in the details below</p>
 
-        <form id="registrationForm">
+        <form >
             <h3>Student Information</h3>
 
             <label>Student Name</label>
-            <input type="text" id="studentName" placeholder="Enter student name" required>
+            <input type="text"  placeholder="Enter student name" required>
 
             <div class="row">
                 <div>
                     <label>Date of Birth</label>
-                    <input type="date" id="dob" required>
+                    <input type="date"  required>
                 </div>
                 <div>
                     <label>Gender</label>
-                    <select id="gender" required>
+                    <select  required>
                         <option value="">Select Gender</option>
                         <option>Male</option>
                         <option>Female</option>
@@ -35,7 +35,7 @@
             </div>
 
             <label>Class Applying For</label>
-            <select id="classApplying" required>
+            <select  required>
                 <option value="">Select Class</option>
                 <option>Nursery</option>
                 <option>LKG</option>
@@ -57,35 +57,35 @@
             <h3>Parent Information</h3>
 
             <label>Father's Name</label>
-            <input type="text" id="fatherName" placeholder="Enter father's name" required>
+            <input type="text"  placeholder="Enter father's name" required>
 
             <label>Mother's Name</label>
-            <input type="text" id="motherName" placeholder="Enter mother's name" required>
+            <input type="text"  placeholder="Enter mother's name" required>
 
             <label>Parent's Mobile Number</label>
-            <input type="tel" id="mobile" placeholder="Enter mobile number" required>
+            <input type="tel"  placeholder="Enter mobile number" required>
 
             <label>Email Address</label>
-            <input type="email" id="email" placeholder="Enter email address">
+            <input type="email"  placeholder="Enter email address">
 
             <h3>Address Information</h3>
 
             <label>Full Address</label>
-            <textarea rows="3"  id="address" placeholder="Enter your full address" required></textarea>
+            <textarea rows="3"   placeholder="Enter your full address" required></textarea>
 
             <div class="row">
                 <div>
                     <label>City</label>
-                    <input type="text" id="city" placeholder="Enter city">
+                    <input type="text" placeholder="Enter city">
                 </div>
                 <div>
                     <label>PIN Code</label>
-                    <input type="text" id="pinCode" placeholder="Enter PIN code">
+                    <input type="text"  placeholder="Enter PIN code">
                 </div>
             </div>
 
             <label>Previous School Name</label>
-            <input type="text" id="previousSchool" placeholder="Enter previous school name">
+            <input type="text" placeholder="Enter previous school name">
 
             <div class="terms">
                 <input type="checkbox" id="agree" required>
@@ -101,41 +101,5 @@
     </div>
 
 </body>
-<script>
-const form = document.getElementById("registrationForm");
 
-form.addEventListener("submit", function(event) {
-
-    event.preventDefault();
-
-    // Get form data
-    let student = {
-        studentName: document.getElementById("studentName").value,
-        dob: document.getElementById("dob").value,
-        gender: document.getElementById("gender").value,
-        classApplying: document.getElementById("classApplying").value,
-        fatherName: document.getElementById("fatherName").value,
-        motherName: document.getElementById("motherName").value,
-        mobile: document.getElementById("mobile").value,
-        email: document.getElementById("email").value,
-        address: document.getElementById("address").value,
-        city: document.getElementById("city").value,
-        pinCode: document.getElementById("pinCode").value,
-        previousSchool: document.getElementById("previousSchool").value
-    };
-
-    // Get existing students
-    let students = JSON.parse(localStorage.getItem("students")) || [];
-
-    // Add new student
-    students.push(student);
-
-    // Save in browser local storage
-    localStorage.setItem("students", JSON.stringify(students));
-
-    alert("Registration Successful!");
-
-    form.reset();
-});
-</script>
 </html>
